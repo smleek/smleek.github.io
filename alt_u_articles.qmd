@@ -1,0 +1,8 @@
+---
+title: "Alternate Universe Articles"
+listing:
+  contents: alt_u_articles
+  type: grid
+  sort: "date desc"
+  fields: [image, headline, blurb]
+---

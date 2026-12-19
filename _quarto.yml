@@ -8,6 +8,7 @@ website:
       - href: index.qmd
         text: Home
       - book_reviews.qmd
+      - alt_u_articles.qmd
       - projects.qmd
       - cv.qmd
     right:

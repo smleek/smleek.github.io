@@ -4,5 +4,29 @@
   },
   "about.qmd": {
     "about.html": "574c657d"
+  },
+  "alt_u_articles/gridlock.qmd": {
+    "gridlock.html": "7a635cac"
+  },
+  "book_reviews/tale-for-the-time-being.qmd": {
+    "tale-for-the-time-being.html": "240d3100"
+  },
+  "book_reviews/pathological.qmd": {
+    "pathological.html": "dd2a78db"
+  },
+  "cv.qmd": {
+    "cv.html": "fea8ce8e"
+  },
+  "alt_u_articles.qmd": {
+    "alt_u_articles.html": "08d5eca1"
+  },
+  "book_reviews.qmd": {
+    "book_reviews.html": "d3564965"
+  },
+  "projects.qmd": {
+    "projects.html": "1ee2da3b"
+  },
+  "projects/report.md": {
+    "report.html": "0c978e24"
   }
 }

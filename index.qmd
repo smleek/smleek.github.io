@@ -2,18 +2,22 @@
 title: "Home"
 ---
 
-## About Me
+# About Me
 
 ## Background
 
-My name is Sujin Leek, and I am a senior studying statistics at Brigham Young University. I created this website so I could showcase the various projects I've completed through school, and so I could finally have a place to share all my thoughts about the books I read.  
+My name is Sujin Leek, and I am a senior studying statistics at Brigham Young University. 
+
+I created this website so I could have someplace to record and show off my various endeavors. Most of my time is taken up by school, but in my free time I love to read, and I have written for the Alternate Universe for the entirety of my college career. 
 
 ![This is me](/images/profile.jpeg)
 
 ## Education
 
 - **Statistics: Emphasis Statistical Science, Minor Mathematics** - Brigham Young University, April 2027
-- **Relevant Coursework**: Introduction to Computer Science (Python), Applied R Programming, Probability and Inference I, II, Statistical Modeling I, II (ANOVA, Regression), Linear Algebra (with computational applications in Python), Calculus I, II, III, Data Science Process, Bayesian Statistics
+- **Relevant Coursework**: Introduction to Computer Science (Python), Applied R Programming, Probability and Inference I, II, Statistical Modeling I, II (ANOVA, Regression), Linear Algebra (with computational applications in Python), Calculus I, II, III, Data Science Process, Bayesian Statistics, Real Analysis, Machine Learning, Analysis of Correlated Data
+
+I am currently applying to graduate programs in statistics for the fall of 2027. 
 
 ## Contact
 

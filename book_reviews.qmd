@@ -1,0 +1,8 @@
+---
+title: "Book Reviews"
+listing:
+  contents: book_reviews
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, date]
+---

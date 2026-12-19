@@ -1,0 +1,21 @@
+[
+  {
+    "listing": "/book_reviews.html",
+    "items": [
+      "/book_reviews/pathological.html",
+      "/book_reviews/tale-for-the-time-being.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/report.html"
+    ]
+  },
+  {
+    "listing": "/alt_u_articles.html",
+    "items": [
+      "/alt_u_articles/gridlock.html"
+    ]
+  }
+]
