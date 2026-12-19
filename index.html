@@ -95,19 +95,20 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <span class="nav-link">
-<span class="menu-text">book_reviews.qmd</span>
-    </span>
+    <a class="nav-link" href="./book_reviews.html"> 
+<span class="menu-text">Book Reviews</span></a>
   </li>  
   <li class="nav-item">
-    <span class="nav-link">
-<span class="menu-text">projects.qmd</span>
-    </span>
+    <a class="nav-link" href="./alt_u_articles.html"> 
+<span class="menu-text">Alternate Universe Articles</span></a>
   </li>  
   <li class="nav-item">
-    <span class="nav-link">
-<span class="menu-text">cv.qmd</span>
-    </span>
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">School and Personal Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">Curriculum Vitae</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -132,10 +133,12 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#about-me" id="toc-about-me" class="nav-link active" data-scroll-target="#about-me">About Me</a></li>
+  <li><a href="#about-me" id="toc-about-me" class="nav-link active" data-scroll-target="#about-me">About Me</a>
+  <ul class="collapse">
   <li><a href="#background" id="toc-background" class="nav-link" data-scroll-target="#background">Background</a></li>
   <li><a href="#education" id="toc-education" class="nav-link" data-scroll-target="#education">Education</a></li>
   <li><a href="#contact" id="toc-contact" class="nav-link" data-scroll-target="#contact">Contact</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -161,12 +164,12 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="about-me" class="level2">
-<h2 class="anchored" data-anchor-id="about-me">About Me</h2>
-</section>
+<section id="about-me" class="level1">
+<h1>About Me</h1>
 <section id="background" class="level2">
 <h2 class="anchored" data-anchor-id="background">Background</h2>
-<p>My name is Sujin Leek, and I am a senior studying statistics at Brigham Young University. I created this website so I could showcase the various projects I’ve completed through school, and so I could finally have a place to share all my thoughts about the books I read.</p>
+<p>My name is Sujin Leek, and I am a senior studying statistics at Brigham Young University.</p>
+<p>I created this website so I could have someplace to record and show off my various endeavors. Most of my time is taken up by school, but in my free time I love to read, and I have written for the Alternate Universe for the entirety of my college career.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="./images/profile.jpeg" class="img-fluid figure-img"></p>
@@ -178,8 +181,9 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="education">Education</h2>
 <ul>
 <li><strong>Statistics: Emphasis Statistical Science, Minor Mathematics</strong> - Brigham Young University, April 2027</li>
-<li><strong>Relevant Coursework</strong>: Introduction to Computer Science (Python), Applied R Programming, Probability and Inference I, II, Statistical Modeling I, II (ANOVA, Regression), Linear Algebra (with computational applications in Python), Calculus I, II, III, Data Science Process, Bayesian Statistics</li>
+<li><strong>Relevant Coursework</strong>: Introduction to Computer Science (Python), Applied R Programming, Probability and Inference I, II, Statistical Modeling I, II (ANOVA, Regression), Linear Algebra (with computational applications in Python), Calculus I, II, III, Data Science Process, Bayesian Statistics, Real Analysis, Machine Learning, Analysis of Correlated Data</li>
 </ul>
+<p>I am currently applying to graduate programs in statistics for the fall of 2027.</p>
 </section>
 <section id="contact" class="level2">
 <h2 class="anchored" data-anchor-id="contact">Contact</h2>
@@ -191,6 +195,7 @@ ul.task-list li input[type="checkbox"] {
 <hr>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -267,7 +272,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/smleek\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
