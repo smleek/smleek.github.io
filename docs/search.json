@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "book_reviews.html",
+    "href": "book_reviews.html",
+    "title": "Book Reviews",
+    "section": "",
+    "text": "Pathological: The True Story of Six Misdiagnoses\n\n\nA memoir that condemns modern psychiatry\n\n\n\nSep 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Tale for the Time Being\n\n\nMy introduction to Ruth Ozeki\n\n\n\nAug 15, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "My name is Sujin Leek, and I am a senior studying statistics at Brigham Young University.\nI created this website so I could have someplace to record and show off my various endeavors. Most of my time is taken up by school, but in my free time I love to read, and I have written for the Alternate Universe for the entirety of my college career.\n\n\n\nThis is me\n\n\n\n\n\n\nStatistics: Emphasis Statistical Science, Minor Mathematics - Brigham Young University, April 2027\nRelevant Coursework: Introduction to Computer Science (Python), Applied R Programming, Probability and Inference I, II, Statistical Modeling I, II (ANOVA, Regression), Linear Algebra (with computational applications in Python), Calculus I, II, III, Data Science Process, Bayesian Statistics, Real Analysis, Machine Learning, Analysis of Correlated Data\n\nI am currently applying to graduate programs in statistics for the fall of 2027.\n\n\n\n\nEmail: smleek04@gmail.com\nGitHub: github.com/smleek\nLinkedIn: linkedin.com/in/sujinleek"
+  },
+  {
+    "objectID": "index.html#background",
+    "href": "index.html#background",
+    "title": "Home",
+    "section": "",
+    "text": "My name is Sujin Leek, and I am a senior studying statistics at Brigham Young University.\nI created this website so I could have someplace to record and show off my various endeavors. Most of my time is taken up by school, but in my free time I love to read, and I have written for the Alternate Universe for the entirety of my college career.\n\n\n\nThis is me"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Home",
+    "section": "",
+    "text": "Statistics: Emphasis Statistical Science, Minor Mathematics - Brigham Young University, April 2027\nRelevant Coursework: Introduction to Computer Science (Python), Applied R Programming, Probability and Inference I, II, Statistical Modeling I, II (ANOVA, Regression), Linear Algebra (with computational applications in Python), Calculus I, II, III, Data Science Process, Bayesian Statistics, Real Analysis, Machine Learning, Analysis of Correlated Data\n\nI am currently applying to graduate programs in statistics for the fall of 2027."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Home",
+    "section": "",
+    "text": "Email: smleek04@gmail.com\nGitHub: github.com/smleek\nLinkedIn: linkedin.com/in/sujinleek"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Sujin Leek\nsmleek04@gmail.com\nProvo, UT\nLast updated: December 18, 2026"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\nBrigham Young University — Provo, UT\n2022–2027\nBachelor of Science in Statistics, Emphasis Statistical Science, Minor Mathematics\nGPA: 3.91"
+  },
+  {
+    "objectID": "cv.html#relevant-coursework",
+    "href": "cv.html#relevant-coursework",
+    "title": "Curriculum Vitae",
+    "section": "Relevant Coursework",
+    "text": "Relevant Coursework\nStatistics\nAnalysis of Correlated Data, Introduction to Bayesian Statistics, Probability and Inference I–II, Statistical Modeling I–II\nMathematics\nFundamentals of Mathematics, Calculus I–III, Elementary Linear Algebra, Theory of Analysis I, Mathematics of Data Science\nProgramming\nIntroduction to Computer Science, Applied R Programming, Computational Linear Algebra, Data Science Process, Machine Learning"
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Curriculum Vitae",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nStatistical Methods\nRegression, Bayesian inference, statistical inference, bootstrap methods, time-series analysis, statistical learning, experimental design\nMachine Learning\nClassification, neural networks, natural language processing, hyperparameter tuning\nProgramming\nPython, R, Git, Bash\nTools\nRStudio, Quarto, Jupyter, GitHub, VSCode"
+  },
+  {
+    "objectID": "cv.html#research-experience",
+    "href": "cv.html#research-experience",
+    "title": "Curriculum Vitae",
+    "section": "Research Experience",
+    "text": "Research Experience\n\nOak Ridge National Laboratory\nScience Undergraduate Laboratory Intern\nMay 2026 – July 2026\n\nDeveloped a machine-learning classifier to predict ServiceNow assignment groups from incident titles and descriptions for the Atmospheric Radiation Measurement Data Center.\n\nLearned intricacies of the 45 assignment groups within the Atmospheric Radiation Measurement user facility.\nCleaned and prepared approximately 18,000 historical tickets for supervised learning, performing such tasks as filtering out test tickets and reassigning incorrectly assigned tickets.\nCompared TF-IDF-based logistic regression and transformer-based models for text classification.\nEmployed oversampling and synthetic data techniques to adjust for underrepresentation in data.\n\nForecasted greenhouse gas levels and wind speed using ARM data.\n\nCleaned and prepared hundreds of netCDF files for analysis.\nForecasted greenhouse gas levels in the Eastern North Atlantic and wind speeds in Oklahoma.\n\n\n\n\nBrigham Young University, Department of Statistics\nResearch Assistant\nJanuary 2026 – April 2026\n\nInvestigated patterns in Utah elementary school immunizations.\n\nScraped data from the Utah Department of Health and Human Services immunization dashboard.\nFound that public schools tend to follow a tighter distribution of vaccine rates than private schools; i.e. while public schools tend to have about an 85% vaccination rate, private schools are more likely to have a much lower or much higher rate.\n\nConducted a simulation study of bootstrap methodology.\n\nRan and recorded over 50 simulations, generating data according to normal and exponential distributions and assessing the accuracy of confidence intervals generated by different bootstrap methods.\nAnalyzed results using a two-way ANOVA model.\n\nAnalyzed longitudinal floral cooler data.\n\nSifted through months of data at 15-minute granularity.\nIdentified seasonal, daily, and long-term patterns in temperature and humidity.\nFound that temperature and humidity varied more during the daytime than during the nighttime regardless of whether the store was open or not, and that seasonal changes affected temperature and humidity variation as well.\n\n\n\n\nLawrence Livermore National Laboratory\nData Science Summer Institute Intern, Multi-phase Equation of State Project\nMay 2025 – August 2025\n\nDeveloped a black-box optimization tool for multi-phase equation of state table generation.\n\nCleaned data for hugoniot and isotherm reactions for nickel, aluminum, and stainless steel.\nGenerated families of equation of state tables for the Multi-Phase Equation of State (MEOS) project using perturbed data points.\nMinimized mean squared error using the L-BFGS-B algorithm.\n\nIntegrated optimizer into larger MEOS infrastructure for future use.\n\nDesigned YAML configuration files for use of optimizer according to project leader’s preferences.\n\nBuilt computer vision model for the creation of amodal masks.\n\nLLNL Data Science Challenge 2025; compared different loss functions in training computer vision model."
+  },
+  {
+    "objectID": "cv.html#teaching-experience",
+    "href": "cv.html#teaching-experience",
+    "title": "Curriculum Vitae",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\n\nBrigham Young University, Department of Statistics\nTeaching Assistant, STAT 240: Probability and Inference\nSeptember 2025 – December 2025\n\nAssisted students with probability and statistical concepts through office hours and exam reviews.\nDeveloped Canvas question banks and exam review materials.\nGraded homework and exams."
+  },
+  {
+    "objectID": "cv.html#presentations",
+    "href": "cv.html#presentations",
+    "title": "Curriculum Vitae",
+    "section": "Presentations",
+    "text": "Presentations\nA Composite Signal of Momentum, Low Beta, and Low Specific Risk\nBYU Battle of the Quants, 2026.\nProvo, Utah.\nEric Haslam, Sujin Leek, Brighton Allen, Cyrena Dean.\nAutomating ServiceNow Ticket Routing Using Machine Learning\nSULI Student Symposium, 2026.\nOak Ridge, Tennessee.\nSujin Leek, Franklin Parry.\nAutomating ServiceNow Ticket Routing Using Machine Learning\nDOE IGNITE-Off, 2026.\nOak Ridge, Tennessee.\nSujin Leek, Franklin Parry.\nBlack-Box Optimization Approach to Creating EOS Families for Materials\nDSSI Summer Symposium, 2025.\nLivermore, CA.\nSujin Leek, Zoe Long, Christine Wu.\nTo Dice or Not to Dice: A Loss-y Dilemma in Amodal Prediction\nLLNL Data Science Challenge, 2025.\nLivermore, CA.\nAkshita Kamsali, Thomas Stanley, Andrew Uriell, Ako Matsuhashi, Sujin Leek."
+  },
+  {
+    "objectID": "cv.html#honors-and-fellowships",
+    "href": "cv.html#honors-and-fellowships",
+    "title": "Curriculum Vitae",
+    "section": "Honors and Fellowships",
+    "text": "Honors and Fellowships\n\n\n\n\n\n\n\nYear\nHonor or Fellowship\n\n\n\n\n2026\nScience Undergraduate Laboratory Internship (SULI)\n\n\n2026\nPedrozzi Scholar\n\n\n2026\nOutstanding Undergraduate in Mathematics\n\n\n2026\nCollege of Computational, Mathematical and Physical Sciences Dean’s List\n\n\n2026\nRichard T. Peery Scholarship\n\n\n2025\nCollege of Computational, Mathematical and Physical Sciences Dean’s List\n\n\n2025\nData Science Summer Institute Internship (DSSI)\n\n\n2023\nBYU Full Tuition Scholarship\n\n\n2022\nCollege of Computational, Mathematical and Physical Sciences Dean’s List"
+  },
+  {
+    "objectID": "cv.html#other-information",
+    "href": "cv.html#other-information",
+    "title": "Curriculum Vitae",
+    "section": "Other Information",
+    "text": "Other Information\nVolunteer Work\nFull-time volunteer representative for the Church of Jesus Christ of Latter-Day Saints from October 2023 – April 2025. Gave English and Korean lessons; collaborated with local church and community members; taught, trained, and managed other missionaries in one-on-one and group settings.\nLanguage Skills\nNative English speaker and professional proficiency in Korean."
+  },
+  {
+    "objectID": "book_reviews/tale-for-the-time-being.html",
+    "href": "book_reviews/tale-for-the-time-being.html",
+    "title": "A Tale for the Time Being",
+    "section": "",
+    "text": "I am writing this review months after reading the book, and it shows.\nI found this book while I was supposed to be studying for the GRE in the BYU library. I’m not really sure what I was expecting; the book cover was kind of giving YA novel depicting Japan as a utopia, and I didn’t have the intention of actually liking the book (yes, I know. I procrastinate by picking up books but try to mitigate my procrastination by picking books I won’t like THAT much). Anyways, my expectations were inaccurate.\nThe book jumps between two perspectives; Ruth, in America, and Nao, in Japan. Nao is a miserable Japanese girl who lived in Sunnyvale before her dad lost his job in the dot-com-bust and her family had to move back to Japan. Ruth is a middle-aged woman who finds herself totally enraptured by Nao’s writing because, A, Nao is a REALLY good writer with an important story to tell, and B, the Japan earthquake has just happened and Ruth is really worried that Nao is dead.\nHere comes my confession: Ruth’s part of the story was not that interesting to me. The main premise is that Ruth finds Nao’s diary in a lunchbox on the beach, and begins to read it. She cannot put it down (neither could I) and reads it out loud to her husband and etc. But gosh, I just didn’t really care about Ruth. After I finished the book, I googled some reviews and found this blog post from Albert Kuo, where he posits that SPOILER SPOILER STOP READING NOW IF YOU CARE Ruth and Nao are the same person. His analysis makes total sense, but I think he misread the epilogue, which is his main supporting point, so I’m mostly just left a little confused. https://blog.albertkuo.me/post/2025-01-05-review-of-a-tale-for-the-time-being/\nOverall, I can’t wait to reread this book next year. Highly recommend."
+  },
+  {
+    "objectID": "alt_u_articles/gridlock.html",
+    "href": "alt_u_articles/gridlock.html",
+    "title": "Sujin Leek",
+    "section": "",
+    "text": "It was a momentuous first day of the 2026 fall semester for new and returning BYU students alike. There were joy-filled mission reunions and the weather was perfect. The only cloud in the sky was a dramatic and unprecedented gridlock stretching from the JKB to the JSB.\nBYU has been steadily increasing enrollment for the past several years, and this year brought yet another record-sized freshman class. Every freshman faces some confusion getting to their classes, but dial up the freshman numbers a little too much, and there will be traffic trouble.\nBetween the sheer number of people and the confusion amongst the freshmen, students found themselves at an absolute standstill during the 10:50-11:00 passing period.\n“It was insane. I kept trying to take a step forward, and I’d get pushed back by someone else trying to get to their class,” said Jacob Stairwell.\n“I was just trying to get to my religion class and there were ten freshmen around me staring at their phones trying to figure out where their next class was,” said Helena Himberburg.\nFreshman Nephi Benson weighed in with the comment that “BYU makes it too hard to tell where my classes are. It would be nice if they assigned someone to come with me to all my classes and make sure I don’t get lost.”"
+  },
+  {
+    "objectID": "book_reviews/pathological.html",
+    "href": "book_reviews/pathological.html",
+    "title": "Pathological: The True Story of Six Misdiagnoses",
+    "section": "",
+    "text": "I haven’t read any reviews of this book (it was a featured book in the San Francisco Libby interface), but I would be willing to bet it is very controversial. Pathological is a memoir recounting Fay’s experience with psychiatry, where doctors repeatedly diagnosed her with various disorders and prescribed her medications without investigating the root causes of her mental illness fully. Fay’s thesis is essentially that the DSM-5 is not rooted in scientific evidence and has done more harm than good.\nThe most compelling parts of the memoir were Fay’s description of her disordered eating as a teenager and her time spent as a special education teacher. Fay was diagnosed with anorexia in her teens due to her refusal to eat a sufficient amount of food, but the real cause of her aversion to food was an upset stomach caused by outside factors and stress. From then on, she and her support system viewed her as someone who was mentally ill, and she spiraled into a sort of hypochondria for most of her adult life, being diagnosed with depression, anxiety, OCD, and ADHD at various times, with a new prescription for each disorder. As a special education teacher, Fay worked with students diagnosed with oppositional defiant disorder, which she hypothesized was simply an expression of hardships at home.\nMost of the book, however, wasn’t very strong. Fay, being an English professor, has found intense significance in punctuation, and every chapter includes an interlude on some punctuation mark. I was not compelled by these passages at all. Additionally, I think Fay could have found better evidence to back up her condemnation of the DSM-5. As a statistics major, I actually agree with her on most counts regarding her criticism of clinical psychology, but to make such a brazen accusation of a pillar of clinical psychology requires a strong backing.\nIn short, the passages depicting Fay’s lived experience made this book enjoyable, but they were dragged down by the lackluster investigative journalism. A similar book that I think does a better job of what Fay was trying to do is Lost Connections by Johann Hari."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "School and Personal Projects",
+    "section": "",
+    "text": "Global Gaussian Oversampling: An Attempt at Improvement on SMOTE for Multi-Label Text Classification\n\n\nA memoir that condemns modern psychiatry\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/report.html",
+    "href": "projects/report.html",
+    "title": "Global Gaussian Oversampling: An Attempt at Improvement on SMOTE for Multi-Label Text Classification",
+    "section": "",
+    "text": "This is the presentation for my final project in STAT 486 (Machine Learning). The full repository is availablehere"
+  },
+  {
+    "objectID": "projects/report.html#what-we-learned-and-would-do-next",
+    "href": "projects/report.html#what-we-learned-and-would-do-next",
+    "title": "Global Gaussian Oversampling: An Attempt at Improvement on SMOTE for Multi-Label Text Classification",
+    "section": "What we learned and would do next",
+    "text": "What we learned and would do next\n\nWhat we learned\nPerhaps the largest takeaway for our group was that text classification is, while somewhat time-consuming, simple for humans and difficult to replicate with classical machine learning models. Multi-label data offers an extra facet of complexity. However, oversampling and class weighting are effective methods for increasing classification metrics.\nAnother lesson learned was the importance of good experimental design. Relying on one train/test split leaves ambiguity as to the reproducibility and effectiveness of a method. Designing a good experiment allows for more robust and communicable results.\n\n\nNext steps\nFuture work on this project could go in many directions. SMOTE combined with Gaussian perturbation of points was one considered direction, and was even tested and found to outperform SMOTE on this dataset. However, the project requires a defensibly new method, and there are already published works on Gaussian perturbation-based SMOTE.\nOther possibilities that combine score optimization with computational resource management are incorporating undersampling as well as oversampling and testing the time spent on synthetic data creation between SMOTE and GGOS.\nPerhaps the most important next step would be to test GGOS versus SMOTE on different datasets and exploring non-text applications.\nFinally, one point of feedback brought up during project presentation was that the normal distribution may not be the best distribution for this application, and a Student’s t-distribution or other more variable distribution might offer better results."
+  },
+  {
+    "objectID": "projects/report.html#reproduction-contributions-and-sources",
+    "href": "projects/report.html#reproduction-contributions-and-sources",
+    "title": "Global Gaussian Oversampling: An Attempt at Improvement on SMOTE for Multi-Label Text Classification",
+    "section": "Reproduction, contributions, and sources",
+    "text": "Reproduction, contributions, and sources\n\nReproduction\nTo reproduce the final results of this endeavor, follow the reproduction instructions in the repository’s README.md.\n\n\nContributions\nAll teammates contributed equally. Sujin provided the initial classification setup as well as the GGOS framework, preliminary experiment, and final comparison. Alyssa helped verify the functions, specifically with MLSMOTE comparisons, and helped synthesize and organize findings. Brayden helped brainstorm the project direction, built reproducible Gaussian MLSMOTE, and helped created visuals.\n\n\nAI assistance\nOpenAI’s ChatGPT (GPT-6) was used throughout the project to assist with coding, brainstorming, understanding new concepts, data visualization, and finding sources. In regards to this report, OpenAI’s ChatGPT (GPT-6) was used to consolidate references.\n\n\nReferences\n\nData\nBattos. (n.d.). MyAnimeList anime data [Data set]. Kaggle. https://www.kaggle.com/datasets/battos/myanimelist-animes\n\n\nPapers and Articles\nCharte, F., Rivera, A. J., del Jesus, M. J., & Herrera, F. (2015). MLSMOTE: Approaching imbalanced multilabel learning through synthetic instance generation. Knowledge-Based Systems, 89, 385–397. https://doi.org/10.1016/j.knosys.2015.07.019\nLee, H., Kim, J., & Kim, S. (2017). Gaussian-based SMOTE algorithm for solving skewed class distributions. International Journal of Fuzzy Logic and Intelligent Systems, 17(4), 229–234. https://doi.org/10.5391/IJFIS.2017.17.4.229\nChawla, N. V., Bowyer, K. W., Hall, L. O., & Kegelmeyer, W. P. (2002). SMOTE: Synthetic minority over-sampling technique. Journal of Artificial Intelligence Research, 16, 321–357. https://doi.org/10.1613/jair.953\nNiteshsukhwani. (2020, June 15). Handling data imbalance in multi-label classification (MLSMOTE). TheCyPhy. https://medium.com/thecyphy/handling-data-imbalance-in-multi-label-classification-mlsmote-531155416b87\n\n\nCode\nNiteshsukhwani. (n.d.). MLSMOTE [Computer software]. GitHub. https://github.com/niteshsukhwani/MLSMOTE\n\n\nPackages\nAll experiments were conducted in Python. Data manipulation and numerical computations were performed using pandas (McKinney, 2010) and NumPy (Harris et al., 2020). Feature extraction, dimensionality reduction, classification, and performance evaluation were implemented using scikit-learn (Pedregosa et al., 2011). SMOTE was implemented using imbalanced-learn (Lemaître et al., 2017), and multi-label stratification was performed using the iterative-stratification package, based on the methodology of Sechidis et al. (2011). Data visualizations were produced using Matplotlib (Hunter, 2007). Package versions and environment specifications are documented in the repository’s pyproject.toml and uv.lock files."
+  },
+  {
+    "objectID": "alt_u_articles.html",
+    "href": "alt_u_articles.html",
+    "title": "Alternate Universe Articles",
+    "section": "",
+    "text": "headline\n\n\nBYU Campus Gridlock As Freshman Enrollment Increases Yet Again\n\n\n\n\n\nblurb\n\n\nBetween the sheer number of people and the confusion amongst the freshmen, students found themselves at an absolute standstill during the 10:50-11:00 passing period on the first day of classes.\n\n\n\n\n\n\n\n\nNo matching items"
+  }
+]
