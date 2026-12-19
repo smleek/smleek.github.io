@@ -1,0 +1,24 @@
+---
+title: "Home"
+---
+
+## About Me
+
+## Background
+
+My name is Sujin Leek, and I am a senior studying statistics at Brigham Young University. I created this website so I could showcase the various projects I've completed through school, and so I could finally have a place to share all my thoughts about the books I read.  
+
+![This is me](/images/profile.jpeg)
+
+## Education
+
+- **Statistics: Emphasis Statistical Science, Minor Mathematics** - Brigham Young University, April 2027
+- **Relevant Coursework**: Introduction to Computer Science (Python), Applied R Programming, Probability and Inference I, II, Statistical Modeling I, II (ANOVA, Regression), Linear Algebra (with computational applications in Python), Calculus I, II, III, Data Science Process, Bayesian Statistics
+
+## Contact
+
+- **Email**: smleek04@gmail.com
+- **GitHub**: [github.com/smleek](https://github.com/smleek)
+- **LinkedIn**: [linkedin.com/in/sujinleek](https://linkedin.com/in/sujinleek)
+
+---

@@ -1,0 +1,21 @@
+project:
+  type: website
+
+website:
+  title: "Sujin Leek"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - book_reviews.qmd
+      - projects.qmd
+      - cv.qmd
+    right:
+      - icon: github
+        href: https://github.com/smleek
+
+format:
+  html:
+    theme: journal
+    css: styles.css
+    toc: true
