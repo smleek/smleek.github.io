@@ -28,5 +28,8 @@
   },
   "projects/report.md": {
     "report.html": "0c978e24"
+  },
+  "projects/bootstrap.qmd": {
+    "bootstrap.html": "ff508d06"
   }
 }

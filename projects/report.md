@@ -1,13 +1,12 @@
 ---
 title: "Global Gaussian Oversampling: An Attempt at Improvement on SMOTE for Multi-Label Text Classification"
-description: "A memoir that condemns modern psychiatry"
-date: 2026-12-10
+description: "My team's final project in STAT 486"
 ---
 
-This is the presentation for my final project in STAT 486 (Machine Learning). The full repository is available[here](https://github.com/smleek/final_project)
+This is the presentation for my final project in STAT 486 (Machine Learning). The full repository is available [here. ](https://github.com/smleek/final_project)
 
 <iframe
-  src="slides/486finalpres.pdf"
+  src="../slides/486finalpres.pdf"
   width="100%"
   height="500px"
   style="border: none;">

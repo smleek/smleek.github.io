@@ -2,7 +2,7 @@
 title: "A Tale for the Time Being"
 description: "My introduction to Ruth Ozeki"
 date: 2026-08-15
-image: tale-for-time-being.jpeg
+image: ../images/tale-for-time-being.jpeg
 ---
 
 I am writing this review months after reading the book, and it shows. 

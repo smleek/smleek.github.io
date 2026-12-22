@@ -1,0 +1,6 @@
+---
+title: "Bootstrapping Infographic"
+description: "A beginner-friendly infographic on bootstrapping, made for WRTG 316"
+---
+
+![the bootstrap](/images/bootstrap.png)
